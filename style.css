@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #fff8f1;
+    color: #333;
+}
+
+header {
+    background: #6f3e26;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #fff8f1;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff8f1;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd4b5;
+}
+
+.banner {
+    background: url("https://t4.ftcdn.net/jpg/00/81/13/95/360_F_81139557_AtIn6GPrjG8dwkNPRK87zBeqKIl2YS2Z.jpg") no-repeat center/cover;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff8f1;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 8px #000;
+}
+
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.product {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 250px;
+    transition: transform 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product h3 {
+    padding: 10px;
+}
+
+.product p {
+    padding: 0 10px 10px;
+}
+
+footer {
+    background: #6f3e26;
+    color: #fff8f1;
+    padding: 20px;
+    text-align: center;
+}
+
+.socials a {
+    color: #fff8f1;
+    margin: 0 10px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-form button {
+    background: #6f3e26;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #5d2c04;
+}
+
+iframe {
+    width: 1000px;
+    height: 500px;
+    border: none;
+    margin-top: 20px;
+}
